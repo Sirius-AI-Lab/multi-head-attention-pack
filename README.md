@@ -2,6 +2,14 @@
 
 A hands-on companion to the Sirius AI Lab visual tutorial.
 
+## Watch and learn
+
+- [Watch the full Multi-Head Attention video on YouTube](https://youtu.be/h3-_Vo1rVG8)
+- [Download the one-page PDF cheat sheet on Gumroad](https://siriusailab.gumroad.com/l/multihead-attention)
+- [Get the companion notebook and solution pack on Gumroad](https://siriusailab.gumroad.com/l/multihead-pack)
+
+The starter and full NumPy solution in this repository are free to use for the tutorial.
+
 ## Get started
 
 Use Python 3.9+ and NumPy:
